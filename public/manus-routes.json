@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Resumen"},{"path":"/?page=eventos","title":"Eventos"},{"path":"/?page=clientes","title":"Clientes"},{"path":"/?page=reservaciones","title":"Reservaciones"}]}
